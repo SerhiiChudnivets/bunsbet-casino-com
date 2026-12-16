@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://wild-royal-nl.nl/sitemap.xml
+Sitemap: https://bunsbet-casino.com/sitemap.xml
