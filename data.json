@@ -1,0 +1,383 @@
+{
+  "name": "bunsbet-casino.com",
+  "site_name": "bunsbet-casino.com",
+  "html_head": "<link rel=\"canonical\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"nl\" href=\"https://wild-royal-nl.nl/\" />\n<link rel=\"alternate\" hreflang=\"nl-NL\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://wild-royal-nl.nl/\" />",
+  "template": "tupchiy",
+  "language_code": "nl",
+  "allow_indexing": false,
+  "redirect_404s_to_homepage": true,
+  "use_www_version": false,
+  "breadcrumbs": true,
+  "content": "<p></p>",
+  "pages": [
+    {
+      "id": 300,
+      "title": "BunsBet Casino",
+      "slug": "nl-nl/",
+      "content": "<p></p>",
+      "seoTitle": "bunsbet-casino.com",
+      "seoDescription": "",
+      "htmlHead": "<link rel=\"canonical\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"nl\" href=\"https://wild-royal-nl.nl/\" />\n<link rel=\"alternate\" hreflang=\"nl-NL\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://wild-royal-nl.nl/\" />",
+      "gptPrompt": "",
+      "heroTitle": "Wild Royal Casino: 6.000+ Spellen en een Bonus over 10 Stortingen",
+      "heroSubtitle": "Welkomstpakket over 10 stortingen",
+      "heroBadge": "Wild Royal Casino – Welkomstpakket tot 17.500€",
+      "ctaText": "Claim je bonus",
+      "tagline": "TOT 17.500€ + 575 FREE SPINS",
+      "heroImage": "",
+      "template": "homepage",
+      "isHomepage": false,
+      "order": 0,
+      "lang": "nl-NL",
+      "faqTitle": "Veelgestelde Vragen",
+      "popupText": "17.500€ + 575 FS",
+      "popupLogo": "",
+      "sections": null,
+      "slots": [
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        }
+      ],
+      "bonuses": [
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        }
+      ],
+      "faq": [],
+      "globalSlotSetId": null,
+      "globalReviewSetId": null,
+      "websiteId": 309,
+      "createdAt": {},
+      "updatedAt": {},
+      "globalSlotSet": null,
+      "globalReviewSet": null,
+      "popup_text": "17.500€ + 575 FS",
+      "hero_title": "Wild Royal Casino: 6.000+ Spellen en een Bonus over 10 Stortingen",
+      "hero_subtitle": "Welkomstpakket over 10 stortingen",
+      "seo_title": "bunsbet-casino.com",
+      "html_head": "<link rel=\"canonical\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"nl\" href=\"https://wild-royal-nl.nl/\" />\n<link rel=\"alternate\" hreflang=\"nl-NL\" href=\"https://wild-royal-nl.nl/nl-nl/\" />\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://wild-royal-nl.nl/\" />",
+      "faq_title": "Veelgestelde Vragen",
+      "hero_badge": "Wild Royal Casino – Welkomstpakket tot 17.500€",
+      "cta_text": "Claim je bonus"
+    }
+  ],
+  "faq_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Wild Royal Casino beschikbaar in Nederland?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja, Wild Royal Casino richt zich op Nederlandse spelers met een Nederlandstalige site, betalingen in euro's en iDEAL als betaalmethode."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoeveel is de welkomstbonus bij Wildroyal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Het welkomstpakket is verdeeld over tien stortingen en levert in totaal tot 17.500€ + 575 free spins op. De eerste storting geeft 100% tot 2.000€ + 100 FS."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Heb ik een bonuscode nodig?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nee, je activeert elke bonus met één klik in de kassa. Een code invoeren is niet nodig."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wat is de minimale storting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "De minimale storting is 20€. Met sommige cryptomunten kun je al vanaf 15€ storten."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hoe lang duurt een uitbetaling?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Opnameverzoeken worden binnen twee dagen beoordeeld. Crypto is meestal het snelst, bankoverschrijvingen duren iets langer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is er een Wildroyal App?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Er is geen app in de officiële stores, maar je kunt de mobiele site toevoegen aan je beginscherm. Die werkt dan als een app."
+        }
+      }
+    ]
+  },
+  "seo_description": null,
+  "redirect_site": null,
+  "class_salt": "868fee7ba25aa37c814671c7fa379ead",
+  "hero_title": "Wild Royal Casino: 6.000+ Spellen en een Bonus over 10 Stortingen",
+  "hero_subtitle": "Welkomstpakket over 10 stortingen",
+  "hero_badge": "Wild Royal Casino – Welkomstpakket tot 17.500€",
+  "cta_text": "Claim je bonus",
+  "tagline": "TOT 17.500€ + 575 FREE SPINS",
+  "features_list": null,
+  "footer_text": "© 2026. Wild Royal Casino. Alle rechten voorbehouden.",
+  "popup_text": "17.500€ + 575 FS",
+  "faq_title": "Veelgestelde Vragen",
+  "login_text": "",
+  "register_text": "",
+  "slots_title": "Populaire Gokkasten bij Wild Royal Casino",
+  "bonus_title": "Wild Royal Bonuses en Promoties",
+  "get_bonus_btn_text": "Registreren",
+  "redirect_link": "/play/ ",
+  "home_name": "BunsBet Casino",
+  "subdomains": null,
+  "accent_color": "#334155",
+  "main_background": "#120e0b",
+  "secondary_background": "#1f1813",
+  "button_background": "#f78d00",
+  "button_text_color": "#120e0b",
+  "text_color": "#ffffff",
+  "color_highlight_text": "#ffd948",
+  "color_main_btn_text": "#120e0b",
+  "cta_background": "#ffd948",
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
+  "header_menu": [
+    {
+      "link": "/play/",
+      "label": "Inloggen",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Bonus",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Spellen",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Live Casino",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Uitbetaling",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_menu": [
+    {
+      "link": "/play/",
+      "label": "Over ons",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Contact",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Verantwoord spelen",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Wedregels",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Privacybeleid",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Algemene voorwaarden",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Cookiebeleid",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_images": [
+    {
+      "link": "/play/",
+      "image": "/uploads/0df6baa1669725275040d7f4782ccb60.webp",
+      "image_alt": "visa"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/97884414b5bebb9e6c0331960aa5c71c.webp",
+      "image_alt": "mastercard"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/657303d64f52b7d3416483142b9b416c.svg",
+      "image_alt": "skrill"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/2767b5abec611eeaecc8af4ad65c2a43.svg",
+      "image_alt": "btc"
+    },
+    {
+      "link": "https://www.gambleaware.org/",
+      "image": "/uploads/d406c25a07780243e74569167c0997fd.webp"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/bbf15b10671656850b4a6181ada2f5e0.webp",
+      "image_alt": "18+"
+    }
+  ],
+  "Slots": [
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    }
+  ],
+  "Bonuses": [
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    }
+  ],
+  "Reviews": null,
+  "FAQ": [
+    {
+      "answer": "Ja, Wild Royal Casino richt zich op Nederlandse spelers met een Nederlandstalige site, betalingen in euro's en iDEAL als betaalmethode.",
+      "question": "Is Wild Royal Casino beschikbaar in Nederland?"
+    },
+    {
+      "answer": "Het welkomstpakket is verdeeld over tien stortingen en levert in totaal tot 17.500€ + 575 free spins op. De eerste storting geeft 100% tot 2.000€ + 100 FS.",
+      "question": "Hoeveel is de welkomstbonus bij Wildroyal?"
+    },
+    {
+      "answer": "Nee, je activeert elke bonus met één klik in de kassa. Een code invoeren is niet nodig.",
+      "question": "Heb ik een bonuscode nodig?"
+    },
+    {
+      "answer": "De minimale storting is 20€. Met sommige cryptomunten kun je al vanaf 15€ storten.",
+      "question": "Wat is de minimale storting?"
+    },
+    {
+      "answer": "Opnameverzoeken worden binnen twee dagen beoordeeld. Crypto is meestal het snelst, bankoverschrijvingen duren iets langer.",
+      "question": "Hoe lang duurt een uitbetaling?"
+    },
+    {
+      "answer": "Er is geen app in de officiële stores, maar je kunt de mobiele site toevoegen aan je beginscherm. Die werkt dan als een app.",
+      "question": "Is er een Wildroyal App?"
+    }
+  ],
+  "url": "bunsbet-casino.com",
+  "_generated_at": "2026-12-16T11:49:48.219Z",
+  "_version": "1.0.0",
+  "_last_deploy": "2026-12-16T11:49:52.380Z",
+  "_deploy_trigger": "pum3uy"
+}
